@@ -5,7 +5,7 @@
 <h1 align="center">M4tools — Digital Workshop</h1>
 <p align="center">
   <strong>Small tools. Serious utility.</strong><br/>
-  Plugins, server utilities, and custom work for Counter-Strike 1.6 (AMXX / GoldSrc) and the web.
+  Plugins, server utilities, and custom work for Anything you wan't e.g: Counter-Strike 1.6 (AMXX / GoldSrc) and the much more.
 </p>
 
 <p align="center">
@@ -20,6 +20,8 @@
 - **[ZE] World Model** — Lightweight AMXX plugin for custom `w_*.mdl` weapon world models ([View on m4tools.org](https://m4tools.org/products/ze-worldmodel))
 - **[ZE] Astra** — VIP-exclusive throwing-blade weapon with head tracking & chain lightning ([View on m4tools.org](https://m4tools.org/products/ze-astra1))
 - **[ZE] Guillotine** — Custom Zombie Escape throwing-knife projectile with return & catch mechanics ([View on m4tools.org](https://m4tools.org/products/ze-guillotine))
+- **[ZE]** - Dual Sword Phantom Slayer [CSO] ([View on m4tools.org]([https://m4tools.org/products/phantom-slayer]))
+- **Crimson Eye - ASCII Python Code** ([View on m4tools.org]([https://m4tools.org/products/crimson-eye-ascii]))
 
 ---
 
