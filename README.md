@@ -25,64 +25,67 @@
 
 ---
 
-### Tech Stack — Polyglot & Language-Agnostic
+### Tech Stack
 
-**Game Dev, Modding & Engines**
-<p align="left">
-  <img src="https://img.shields.io/badge/AMX_Mod_X-Pawn-163D3C?style=for-the-badge&logo=counterstrike&logoColor=C5F36A" alt="AMX Mod X / Pawn" />
-  <img src="https://img.shields.io/badge/GoldSrc_%2F_ReHLDS-Engine-163D3C?style=for-the-badge&logo=steam&logoColor=E76A3C" alt="GoldSrc / ReHLDS" />
-  <img src="https://img.shields.io/badge/SourceMod-SourcePawn-163D3C?style=for-the-badge&logo=counterstrike&logoColor=C5F36A" alt="SourceMod" />
-  <img src="https://img.shields.io/badge/Lua-FiveM_%2F_Roblox-163D3C?style=for-the-badge&logo=lua&logoColor=C5F36A" alt="Lua" />
-  <img src="https://img.shields.io/badge/C%23-Unity_%2F_.NET-163D3C?style=for-the-badge&logo=csharp&logoColor=E76A3C" alt="C#" />
-  <img src="https://img.shields.io/badge/Godot-GDScript-163D3C?style=for-the-badge&logo=godotengine&logoColor=C5F36A" alt="Godot" />
+**Game Modding & Engines** &nbsp;
+<a href="https://www.amxmodx.org/" title="AMX Mod X (Pawn)"><img src="https://cdn.simpleicons.org/counterstrike/C5F36A" alt="AMXX / Pawn" width="16" height="16" /></a>&nbsp;
+<a href="https://github.com/alliedmodders/amxmodx" title="GoldSrc / ReHLDS"><img src="https://cdn.simpleicons.org/steam/E76A3C" alt="GoldSrc / ReHLDS" width="16" height="16" /></a>&nbsp;
+<a href="https://www.lua.org/" title="Lua"><img src="https://skillicons.dev/icons?i=lua" alt="Lua" width="16" height="16" /></a>&nbsp;
+<a href="https://unity.com/" title="Unity"><img src="https://skillicons.dev/icons?i=unity" alt="Unity" width="16" height="16" /></a>&nbsp;
+<a href="https://www.unrealengine.com/" title="Unreal Engine"><img src="https://skillicons.dev/icons?i=unreal" alt="Unreal Engine" width="16" height="16" /></a>&nbsp;
+<a href="https://godotengine.org/" title="Godot"><img src="https://skillicons.dev/icons?i=godot" alt="Godot" width="16" height="16" /></a>
+
+**Languages & Systems** &nbsp;
+<a href="https://en.cppreference.com/w/c" title="C"><img src="https://skillicons.dev/icons?i=c" alt="C" width="16" height="16" /></a>&nbsp;
+<a href="https://isocpp.org/" title="C++"><img src="https://skillicons.dev/icons?i=cpp" alt="C++" width="16" height="16" /></a>&nbsp;
+<a href="https://learn.microsoft.com/en-us/dotnet/csharp/" title="C#"><img src="https://skillicons.dev/icons?i=cs" alt="C#" width="16" height="16" /></a>&nbsp;
+<a href="https://www.rust-lang.org/" title="Rust"><img src="https://skillicons.dev/icons?i=rust" alt="Rust" width="16" height="16" /></a>&nbsp;
+<a href="https://go.dev/" title="Go"><img src="https://skillicons.dev/icons?i=go" alt="Go" width="16" height="16" /></a>&nbsp;
+<a href="https://www.java.com/" title="Java"><img src="https://skillicons.dev/icons?i=java" alt="Java" width="16" height="16" /></a>&nbsp;
+<a href="https://kotlinlang.org/" title="Kotlin"><img src="https://skillicons.dev/icons?i=kotlin" alt="Kotlin" width="16" height="16" /></a>&nbsp;
+<a href="https://www.swift.org/" title="Swift"><img src="https://skillicons.dev/icons?i=swift" alt="Swift" width="16" height="16" /></a>&nbsp;
+<a href="https://dart.dev/" title="Dart"><img src="https://skillicons.dev/icons?i=dart" alt="Dart" width="16" height="16" /></a>&nbsp;
+<a href="https://www.python.org/" title="Python"><img src="https://skillicons.dev/icons?i=python" alt="Python" width="16" height="16" /></a>&nbsp;
+<a href="https://www.ruby-lang.org/" title="Ruby"><img src="https://skillicons.dev/icons?i=ruby" alt="Ruby" width="16" height="16" /></a>&nbsp;
+<a href="https://www.php.net/" title="PHP"><img src="https://skillicons.dev/icons?i=php" alt="PHP" width="16" height="16" /></a>
+
+**Web, Backend & Frameworks** &nbsp;
+<a href="https://developer.mozilla.org/en-US/docs/Web/HTML" title="HTML5"><img src="https://skillicons.dev/icons?i=html" alt="HTML5" width="16" height="16" /></a>&nbsp;
+<a href="https://developer.mozilla.org/en-US/docs/Web/CSS" title="CSS3"><img src="https://skillicons.dev/icons?i=css" alt="CSS3" width="16" height="16" /></a>&nbsp;
+<a href="https://sass-lang.com/" title="Sass"><img src="https://skillicons.dev/icons?i=sass" alt="Sass" width="16" height="16" /></a>&nbsp;
+<a href="https://tailwindcss.com/" title="Tailwind CSS"><img src="https://skillicons.dev/icons?i=tailwind" alt="Tailwind CSS" width="16" height="16" /></a>&nbsp;
+<a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" title="JavaScript"><img src="https://skillicons.dev/icons?i=js" alt="JavaScript" width="16" height="16" /></a>&nbsp;
+<a href="https://www.typescriptlang.org/" title="TypeScript"><img src="https://skillicons.dev/icons?i=ts" alt="TypeScript" width="16" height="16" /></a>&nbsp;
+<a href="https://react.dev/" title="React"><img src="https://skillicons.dev/icons?i=react" alt="React" width="16" height="16" /></a>&nbsp;
+<a href="https://nextjs.org/" title="Next.js"><img src="https://skillicons.dev/icons?i=nextjs" alt="Next.js" width="16" height="16" /></a>&nbsp;
+<a href="https://vuejs.org/" title="Vue.js"><img src="https://skillicons.dev/icons?i=vue" alt="Vue.js" width="16" height="16" /></a>&nbsp;
+<a href="https://svelte.dev/" title="Svelte"><img src="https://skillicons.dev/icons?i=svelte" alt="Svelte" width="16" height="16" /></a>&nbsp;
+<a href="https://laravel.com/" title="Laravel"><img src="https://skillicons.dev/icons?i=laravel" alt="Laravel" width="16" height="16" /></a>&nbsp;
+<a href="https://nodejs.org/" title="Node.js"><img src="https://skillicons.dev/icons?i=nodejs" alt="Node.js" width="16" height="16" /></a>&nbsp;
+<a href="https://expressjs.com/" title="Express"><img src="https://skillicons.dev/icons?i=express" alt="Express" width="16" height="16" /></a>&nbsp;
+<a href="https://fastapi.tiangolo.com/" title="FastAPI"><img src="https://skillicons.dev/icons?i=fastapi" alt="FastAPI" width="16" height="16" /></a>&nbsp;
+<a href="https://www.djangoproject.com/" title="Django"><img src="https://skillicons.dev/icons?i=django" alt="Django" width="16" height="16" /></a>&nbsp;
+<a href="https://flutter.dev/" title="Flutter"><img src="https://skillicons.dev/icons?i=flutter" alt="Flutter" width="16" height="16" /></a>
+
+**Databases, Shell & Infra** &nbsp;
+<a href="https://mariadb.org/" title="MariaDB / MySQL"><img src="https://skillicons.dev/icons?i=mysql" alt="MariaDB / MySQL" width="16" height="16" /></a>&nbsp;
+<a href="https://www.postgresql.org/" title="PostgreSQL"><img src="https://skillicons.dev/icons?i=postgres" alt="PostgreSQL" width="16" height="16" /></a>&nbsp;
+<a href="https://www.sqlite.org/" title="SQLite"><img src="https://skillicons.dev/icons?i=sqlite" alt="SQLite" width="16" height="16" /></a>&nbsp;
+<a href="https://www.mongodb.com/" title="MongoDB"><img src="https://skillicons.dev/icons?i=mongodb" alt="MongoDB" width="16" height="16" /></a>&nbsp;
+<a href="https://redis.io/" title="Redis"><img src="https://skillicons.dev/icons?i=redis" alt="Redis" width="16" height="16" /></a>&nbsp;
+<a href="https://firebase.google.com/" title="Firebase"><img src="https://skillicons.dev/icons?i=firebase" alt="Firebase" width="16" height="16" /></a>&nbsp;
+<a href="https://www.gnu.org/software/bash/" title="Bash / Shell"><img src="https://skillicons.dev/icons?i=bash" alt="Bash" width="16" height="16" /></a>&nbsp;
+<a href="https://learn.microsoft.com/en-us/powershell/" title="PowerShell"><img src="https://skillicons.dev/icons?i=powershell" alt="PowerShell" width="16" height="16" /></a>&nbsp;
+<a href="https://www.linux.org/" title="Linux"><img src="https://skillicons.dev/icons?i=linux" alt="Linux" width="16" height="16" /></a>&nbsp;
+<a href="https://www.docker.com/" title="Docker"><img src="https://skillicons.dev/icons?i=docker" alt="Docker" width="16" height="16" /></a>&nbsp;
+<a href="https://nginx.org/" title="Nginx"><img src="https://skillicons.dev/icons?i=nginx" alt="Nginx" width="16" height="16" /></a>&nbsp;
+<a href="https://git-scm.com/" title="Git"><img src="https://skillicons.dev/icons?i=git" alt="Git" width="16" height="16" /></a>&nbsp;
+<a href="https://github.com/" title="GitHub"><img src="https://skillicons.dev/icons?i=github" alt="GitHub" width="16" height="16" /></a>&nbsp;
+<a href="https://www.cloudflare.com/" title="Cloudflare"><img src="https://skillicons.dev/icons?i=cloudflare" alt="Cloudflare" width="16" height="16" /></a>
+
+---
+
+### GitHub Activity
+<p align="center">
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=m4tools&hide_border=true&background=0D1F1E&ring=E76A3C&fire=C5F36A&currStreakLabel=C5F36A&sideLabels=EEF4F2&currStreakNum=EEF4F2&sideNums=EEF4F2&dates=96ABA7" alt="m4tools GitHub streak" />
 </p>
-
-**Systems & High-Performance**
-<p align="left">
-  <img src="https://img.shields.io/badge/C-Low--Level-163D3C?style=for-the-badge&logo=c&logoColor=C5F36A" alt="C" />
-  <img src="https://img.shields.io/badge/C%2B%2B-Modules_%26_Native-163D3C?style=for-the-badge&logo=cplusplus&logoColor=E76A3C" alt="C++" />
-  <img src="https://img.shields.io/badge/Rust-Systems-163D3C?style=for-the-badge&logo=rust&logoColor=C5F36A" alt="Rust" />
-  <img src="https://img.shields.io/badge/Go-Concurrency-163D3C?style=for-the-badge&logo=go&logoColor=E76A3C" alt="Go" />
-  <img src="https://img.shields.io/badge/Java-JVM_%2F_Plugins-163D3C?style=for-the-badge&logo=openjdk&logoColor=C5F36A" alt="Java" />
-  <img src="https://img.shields.io/badge/Assembly-x86_%2F_Reverse-163D3C?style=for-the-badge&logo=assemblyscript&logoColor=E76A3C" alt="Assembly" />
-</p>
-
-**Web Frontend & UI**
-<p align="left">
-  <img src="https://img.shields.io/badge/HTML5-Markup-163D3C?style=for-the-badge&logo=html5&logoColor=E76A3C" alt="HTML5" />
-  <img src="https://img.shields.io/badge/CSS3-Styling-163D3C?style=for-the-badge&logo=css3&logoColor=C5F36A" alt="CSS3" />
-  <img src="https://img.shields.io/badge/JavaScript-ESNext-163D3C?style=for-the-badge&logo=javascript&logoColor=C5F36A" alt="JavaScript" />
-  <img src="https://img.shields.io/badge/TypeScript-Typed_JS-163D3C?style=for-the-badge&logo=typescript&logoColor=E76A3C" alt="TypeScript" />
-  <img src="https://img.shields.io/badge/React-Frontend-163D3C?style=for-the-badge&logo=react&logoColor=C5F36A" alt="React" />
-  <img src="https://img.shields.io/badge/Next.js-Full--Stack-163D3C?style=for-the-badge&logo=nextdotjs&logoColor=E76A3C" alt="Next.js" />
-  <img src="https://img.shields.io/badge/Vue.js-UI-163D3C?style=for-the-badge&logo=vuedotjs&logoColor=C5F36A" alt="Vue.js" />
-  <img src="https://img.shields.io/badge/Tailwind_CSS-Utility-163D3C?style=for-the-badge&logo=tailwindcss&logoColor=E76A3C" alt="Tailwind CSS" />
-</p>
-
-**Backend, APIs & Scripting**
-<p align="left">
-  <img src="https://img.shields.io/badge/PHP-Backend-163D3C?style=for-the-badge&logo=php&logoColor=C5F36A" alt="PHP" />
-  <img src="https://img.shields.io/badge/Laravel-Framework-163D3C?style=for-the-badge&logo=laravel&logoColor=E76A3C" alt="Laravel" />
-  <img src="https://img.shields.io/badge/Node.js-Runtime-163D3C?style=for-the-badge&logo=nodedotjs&logoColor=C5F36A" alt="Node.js" />
-  <img src="https://img.shields.io/badge/Python-Automation_%26_CLI-163D3C?style=for-the-badge&logo=python&logoColor=E76A3C" alt="Python" />
-  <img src="https://img.shields.io/badge/FastAPI-APIs-163D3C?style=for-the-badge&logo=fastapi&logoColor=C5F36A" alt="FastAPI" />
-  <img src="https://img.shields.io/badge/Bash_%2F_Shell-Scripting-163D3C?style=for-the-badge&logo=gnubash&logoColor=E76A3C" alt="Bash / Shell" />
-  <img src="https://img.shields.io/badge/PowerShell-Windows_Ops-163D3C?style=for-the-badge&logo=powershell&logoColor=C5F36A" alt="PowerShell" />
-</p>
-
-**Databases & Storage**
-<p align="left">
-  <img src="https://img.shields.io/badge/MySQL-Relational-163D3C?style=for-the-badge&logo=mysql&logoColor=C5F36A" alt="MySQL" />
-  <img src="https://img.shields.io/badge/MariaDB-Database-163D3C?style=for-the-badge&logo=mariadb&logoColor=E76A3C" alt="MariaDB" />
-  <img src="https://img.shields.io/badge/PostgreSQL-SQL-163D3C?style=for-the-badge&logo=postgresql&logoColor=C5F36A" alt="PostgreSQL" />
-  <img src="https://img.shields.io/badge/SQLite-Embedded-163D3C?style=for-the-badge&logo=sqlite&logoColor=E76A3C" alt="SQLite" />
-  <img src="https://img.shields.io/badge/MongoDB-NoSQL-163D3C?style=for-the-badge&logo=mongodb&logoColor=C5F36A" alt="MongoDB" />
-  <img src="https://img.shields.io/badge/Redis-In--Memory-163D3C?style=for-the-badge&logo=redis&logoColor=E76A3C" alt="Redis" />
-</p>
-
-**DevOps, Servers & Tools**
-<p align="left">
-  <img src="https://img.shields.io/badge/Linux-Debian_%2F_Ubuntu-163D3C?style=for-the-badge&logo=linux&logoColor=C5F36A" alt="Linux" />
-  <img src="https://img.shields.io/badge/Docker-Containers-163D3C?style=for-the-badge&logo=docker&logoColor=E76A3C" alt="Docker" />
-  <img src="https://img.shields.io/badge/Nginx-Reverse_Proxy-163D3C?style=for-the-badge&logo=nginx&logoColor=C5F36A" alt="Nginx" />
-  <img src="
