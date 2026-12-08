@@ -25,6 +25,7 @@
 | **[ZE] Guillotine** | Custom Zombie Escape throwing-knife projectile with return & catch mechanics | [m4tools.org](https://m4tools.org/products/ze-guillotine) |
 | **[ZE] Dual Sword Phantom Slayer [CSO]** | Custom dual-sword weapon plugin | [m4tools.org](https://m4tools.org/products/phantom-slayer) |
 | **Crimson Eye — ASCII Python Code** | Terminal ASCII animation script | [m4tools.org](https://m4tools.org/products/crimson-eye-ascii) |
+| **Christmas Cat — ASCII** | Terminal ASCII art / animation script | [m4tools.org](https://m4tools.org/products/christmas-cat-ascii) |
 
 ---
 
