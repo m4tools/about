@@ -26,7 +26,7 @@
 | **[ZE] Dual Sword Phantom Slayer [CSO]** | Custom dual-sword weapon plugin | [m4tools.org](https://m4tools.org/products/phantom-slayer) |
 | **Crimson Eye — ASCII Python Code** | Terminal ASCII animation script | [m4tools.org](https://m4tools.org/products/crimson-eye-ascii) |
 | **Christmas Cat — ASCII** | Terminal ASCII art / animation script | [m4tools.org](https://m4tools.org/products/christmas-cat-ascii) |
-
+| **Blood Moon — ASCII** | Terminal ASCII art / animation script | [m4tools.org](https://m4tools.org/products/blood-moon-ascii) |
 ---
 
 ### Tech Stack
