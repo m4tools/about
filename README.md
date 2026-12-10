@@ -22,6 +22,7 @@
 | Release | Description | Link |
 | :--- | :--- | :--- |
 | **Minecraft Server Network — Custom Work** | Professional Minecraft network development, custom plugins, server configuration, proxy integration, and performance optimization | [m4tools.org](https://m4tools.org/products/minecraft-server-cw) |
+| **Counter-Strike 1.6 Server Setup — Custom Work** | Professional CS 1.6 server development, AMX Mod X integration, GoldSrc configuration, custom plugins, gameplay systems, and server deployment | [m4tools.org](https://m4tools.org/products/cs16-cw-setup) |
 | **[ZE] World Model** | Lightweight AMXX plugin for custom `w_*.mdl` weapon world models | [m4tools.org](https://m4tools.org/products/ze-worldmodel) |
 | **[ZE] Astra** | VIP-exclusive throwing-blade weapon with head tracking & chain lightning | [m4tools.org](https://m4tools.org/products/ze-astra1) |
 | **[ZE] Guillotine** | Custom Zombie Escape throwing-knife projectile with return & catch mechanics | [m4tools.org](https://m4tools.org/products/ze-guillotine) |
