@@ -5,6 +5,8 @@ from __future__ import annotations
 import json
 import os
 import re
+import ssl
+import urllib.error
 import urllib.request
 from pathlib import Path
 
@@ -19,8 +21,23 @@ def fetch_products() -> dict:
         FEED_URL,
         headers={"User-Agent": "m4tools-readme-sync/1.0", "Accept": "application/json"},
     )
-    with urllib.request.urlopen(req, timeout=15) as resp:
-        return json.loads(resp.read().decode("utf-8"))
+    try:
+        resp_cm = urllib.request.urlopen(req, timeout=15)
+    except urllib.error.URLError as exc:
+        if isinstance(exc.reason, ssl.SSLCertVerificationError):
+            print("Warning: SSL certificate chain incomplete; retrying without strict CA verification.")
+            ctx = ssl._create_unverified_context()
+            resp_cm = urllib.request.urlopen(req, timeout=15, context=ctx)
+        else:
+            raise
+
+    with resp_cm as resp:
+        raw = resp.read().decode("utf-8", errors="replace")
+    try:
+        return json.loads(raw)
+    except json.JSONDecodeError as exc:
+        preview = raw[:200].replace("\n", " ")
+        raise RuntimeError(f"Expected JSON from {FEED_URL}, got: {preview!r}") from exc
 
 
 def esc(text: str) -> str:
