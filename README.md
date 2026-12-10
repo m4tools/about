@@ -1,3 +1,4 @@
+
 <p align="center">
   <a href="https://m4tools.org"><img src="./m4tools-cover-2560x800.png" alt="m4tools — Digital Workshop" width="100%" /></a>
 </p>
@@ -5,7 +6,7 @@
 <h1 align="center">M4tools — Digital Workshop</h1>
 <p align="center">
   <strong>Small tools. Serious utility.</strong><br/>
-  Language-agnostic plugins, server utilities, and custom software — from Counter-Strike 1.6 (AMXX / GoldSrc) to full-stack web, systems programming, and automation.
+  Language-agnostic plugins, server utilities, Minecraft network development, and custom software — from Counter-Strike 1.6 (AMXX / GoldSrc) and Minecraft server infrastructure to full-stack web, systems programming, and automation.
 </p>
 
 <p align="center">
@@ -20,6 +21,7 @@
 
 | Release | Description | Link |
 | :--- | :--- | :--- |
+| **Minecraft Server Network — Custom Work** | Professional Minecraft network development, custom plugins, server configuration, proxy integration, and performance optimization | [m4tools.org](https://m4tools.org/products/minecraft-server-cw) |
 | **[ZE] World Model** | Lightweight AMXX plugin for custom `w_*.mdl` weapon world models | [m4tools.org](https://m4tools.org/products/ze-worldmodel) |
 | **[ZE] Astra** | VIP-exclusive throwing-blade weapon with head tracking & chain lightning | [m4tools.org](https://m4tools.org/products/ze-astra1) |
 | **[ZE] Guillotine** | Custom Zombie Escape throwing-knife projectile with return & catch mechanics | [m4tools.org](https://m4tools.org/products/ze-guillotine) |
@@ -27,6 +29,7 @@
 | **Crimson Eye — ASCII Python Code** | Terminal ASCII animation script | [m4tools.org](https://m4tools.org/products/crimson-eye-ascii) |
 | **Christmas Cat — ASCII** | Terminal ASCII art / animation script | [m4tools.org](https://m4tools.org/products/christmas-cat-ascii) |
 | **Blood Moon — ASCII** | Terminal ASCII art / animation script | [m4tools.org](https://m4tools.org/products/blood-moon-ascii) |
+
 ---
 
 ### Tech Stack
@@ -41,6 +44,7 @@
 ---
 
 ### GitHub Activity
+
 <p align="center">
   <img src="https://github-readme-streak-stats.herokuapp.com/?user=m4tools&hide_border=true&background=0D1F1E&ring=E76A3C&fire=C5F36A&currStreakLabel=C5F36A&sideLabels=EEF4F2&currStreakNum=EEF4F2&sideNums=EEF4F2&dates=96ABA7" alt="m4tools GitHub streak" />
 </p>
