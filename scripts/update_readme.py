@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Fetch published M4Tools products and update README.md between marker comments."""
+"""Fetch published M4Tools products (or read dispatch payload) and update README.md."""
 from __future__ import annotations
 
 import json
@@ -16,7 +16,25 @@ START_MARKER = "<!-- M4TOOLS:PRODUCTS:START -->"
 END_MARKER = "<!-- M4TOOLS:PRODUCTS:END -->"
 
 
+def load_event_payload() -> dict | None:
+    raw_event = (os.environ.get("M4TOOLS_EVENT_PAYLOAD") or "").strip()
+    if not raw_event or raw_event == "null":
+        return None
+    try:
+        data = json.loads(raw_event)
+    except json.JSONDecodeError:
+        return None
+    if isinstance(data, dict) and isinstance(data.get("products"), list):
+        print(f"Using {len(data['products'])} products from repository_dispatch payload.")
+        return data
+    return None
+
+
 def fetch_products() -> dict:
+    event_payload = load_event_payload()
+    if event_payload is not None:
+        return event_payload
+
     req = urllib.request.Request(
         FEED_URL,
         headers={"User-Agent": "m4tools-readme-sync/1.0", "Accept": "application/json"},
@@ -36,6 +54,12 @@ def fetch_products() -> dict:
     try:
         return json.loads(raw)
     except json.JSONDecodeError as exc:
+        if "/aes.js" in raw:
+            raise RuntimeError(
+                "InfinityFree's /aes.js bot challenge blocked direct HTTP fetch from GitHub Actions. "
+                "Save a product in m4tools.org admin (which pushes products directly via repository_dispatch) "
+                "or place Cloudflare in front of m4tools.org for manual/scheduled runs."
+            ) from exc
         preview = raw[:200].replace("\n", " ")
         raise RuntimeError(f"Expected JSON from {FEED_URL}, got: {preview!r}") from exc
 
