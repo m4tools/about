@@ -25,6 +25,7 @@ jobs:
       - name: Fetch products and update README.md
         env:
           M4TOOLS_PRODUCTS_URL: https://m4tools.org/api/github/products.json
+          M4TOOLS_EVENT_PAYLOAD: ${{ toJson(github.event.client_payload) }}
         run: python3 scripts/update_readme.py
 
       - name: Commit and push README.md if changed
