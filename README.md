@@ -22,10 +22,10 @@
 
 | Release | Description | Link |
 | :--- | :--- | :--- |
+| **Custom Work - Counter Strike 1.6 Server Setup** | Professional Counter-Strike 1.6 server development, installation, configuration, and customization. From AMX Mod X integration and custom plugins to gameplay... | [m4tools.org](https://m4tools.org/products/cs16-cw-setup) |
+| **AMXX Plugin - Map Manager** | Complete Zombie Escape / CS 1.6 map voting, RTV, admin vote menus, voice countdown queue, and safe round-end map transition manager for AMX Mod X (v1.0). | [m4tools.org](https://m4tools.org/products/amxx-mapmanager) |
 | **Merry Christmas Cat - ASCII Python Code** | A cozy 1280×720 60 FPS pixel-art Christmas animation in Python featuring a playful tabby cat, twinkling tree lights, falling snow, and built-in music-box aud... | [m4tools.org](https://m4tools.org/products/christmas-cat-ascii) |
 | **Crimson Eye - ASCII Python Code** | Crimson Eye - ASCII Python Code | [m4tools.org](https://m4tools.org/products/crimson-eye-ascii) |
-| **AMXX Plugin - Map Manager** | Complete Zombie Escape / CS 1.6 map voting, RTV, admin vote menus, voice countdown queue, and safe round-end map transition manager for AMX Mod X (v1.0). | [m4tools.org](https://m4tools.org/products/amxx-mapmanager) |
-| **Custom Work - Counter Strike 1.6 Server Setup** | Professional Counter-Strike 1.6 server development, installation, configuration, and customization. From AMX Mod X integration and custom plugins to gameplay... | [m4tools.org](https://m4tools.org/products/cs16-cw-setup) |
 | **AMXX Plugin - [ZE] World Model** | This Plugin let you set a custom world model (w_ model) on your weapons | [m4tools.org](https://m4tools.org/products/ze-worldmodel) |
 | **Custom Work - Minecraft Server Network** | Professional Minecraft server network development, customization, configuration, and integration. Get a tailored multiplayer experience with custom systems,... | [m4tools.org](https://m4tools.org/products/minecraft-server-cw) |
 | **Blood Moon Tree - ASCII Python Code** | ASCII Blood Moon Tree Coded With Python | [m4tools.org](https://m4tools.org/products/blood-moon-ascii) |
