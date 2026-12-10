@@ -22,15 +22,15 @@
 
 | Release | Description | Link |
 | :--- | :--- | :--- |
-| **Minecraft Server Network — Custom Work** | Professional Minecraft network development, custom plugins, server configuration, proxy integration, and performance optimization | [m4tools.org](https://m4tools.org/products/minecraft-server-cw) |
-| **Counter-Strike 1.6 Server Setup — Custom Work** | Professional CS 1.6 server development, AMX Mod X integration, GoldSrc configuration, custom plugins, gameplay systems, and server deployment | [m4tools.org](https://m4tools.org/products/cs16-cw-setup) |
-| **[ZE] World Model** | Lightweight AMXX plugin for custom `w_*.mdl` weapon world models | [m4tools.org](https://m4tools.org/products/ze-worldmodel) |
-| **[ZE] Astra** | VIP-exclusive throwing-blade weapon with head tracking & chain lightning | [m4tools.org](https://m4tools.org/products/ze-astra1) |
-| **[ZE] Guillotine** | Custom Zombie Escape throwing-knife projectile with return & catch mechanics | [m4tools.org](https://m4tools.org/products/ze-guillotine) |
-| **[ZE] Dual Sword Phantom Slayer [CSO]** | Custom dual-sword weapon plugin | [m4tools.org](https://m4tools.org/products/phantom-slayer) |
-| **Crimson Eye — ASCII Python Code** | Terminal ASCII animation script | [m4tools.org](https://m4tools.org/products/crimson-eye-ascii) |
-| **Christmas Cat — ASCII** | Terminal ASCII art / animation script | [m4tools.org](https://m4tools.org/products/christmas-cat-ascii) |
-| **Blood Moon — ASCII** | Terminal ASCII art / animation script | [m4tools.org](https://m4tools.org/products/blood-moon-ascii) |
+| **Custom Work - Counter Strike 1.6 Server Setup** | Professional Counter-Strike 1.6 server development, installation, configuration, and customization. From AMX Mod X integration and custom plugins to gameplay... | [m4tools.org](https://m4tools.org/products/cs16-cw-setup) |
+| **Merry Christmas Cat - ASCII Python Code** | A cozy 1280×720 60 FPS pixel-art Christmas animation in Python featuring a playful tabby cat, twinkling tree lights, falling snow, and built-in music-box aud... | [m4tools.org](https://m4tools.org/products/christmas-cat-ascii) |
+| **Crimson Eye - ASCII Python Code** | Crimson Eye - ASCII Python Code | [m4tools.org](https://m4tools.org/products/crimson-eye-ascii) |
+| **AMXX Plugin - [ZE] World Model** | This Plugin let you set a custom world model (w_ model) on your weapons | [m4tools.org](https://m4tools.org/products/ze-worldmodel) |
+| **Custom Work - Minecraft Server Network** | Professional Minecraft server network development, customization, configuration, and integration. Get a tailored multiplayer experience with custom systems,... | [m4tools.org](https://m4tools.org/products/minecraft-server-cw) |
+| **Blood Moon Tree - ASCII Python Code** | ASCII Blood Moon Tree Coded With Python | [m4tools.org](https://m4tools.org/products/blood-moon-ascii) |
+| **AMXX Plugin - [ZE] Guillotine** | Guillotine Is a CSO Meele Weapon Knife or as known with Blood Dripper | [m4tools.org](https://m4tools.org/products/ze-guillotine) |
+| **[ZE] Astra** | Astra Is a CSO Weapon Published by Counter-Strike Nexon or what known with (CSO) | [m4tools.org](https://m4tools.org/products/ze-astra1) |
+| **ZE - Dual Sword Phantom Slayer [CSO]** | These dual swords were infused with the absolute power of both the gatekeepers of the heaven and the gatekeeper of the underworld in order to destroy the evi... | [m4tools.org](https://m4tools.org/products/phantom-slayer) |
 
 <!-- M4TOOLS:PRODUCTS:END -->
 
