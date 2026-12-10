@@ -1,0 +1,40 @@
+name: Update M4Tools README from Store Feed
+
+on:
+  repository_dispatch:
+    types: [m4tools-products-updated]
+  workflow_dispatch:
+  schedule:
+    - cron: '0 */6 * * *'
+
+permissions:
+  contents: write
+
+jobs:
+  update-readme:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - name: Fetch products and update README.md
+        env:
+          M4TOOLS_PRODUCTS_URL: https://m4tools.org/api/github/products.json
+        run: python3 scripts/update_readme.py
+
+      - name: Commit and push README.md if changed
+        run: |
+          if git diff --quiet README.md; then
+            echo "README.md is already up to date."
+            exit 0
+          fi
+          git config user.name "m4tools-bot"
+          git config user.email "bot@m4tools.org"
+          git add README.md
+          git commit -m "chore: sync products catalog in README.md"
+          git push

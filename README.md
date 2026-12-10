@@ -1,4 +1,3 @@
-
 <p align="center">
   <a href="https://m4tools.org"><img src="./m4tools-cover-2560x800.png" alt="m4tools — Digital Workshop" width="100%" /></a>
 </p>
@@ -19,6 +18,8 @@
 
 ### Featured Releases
 
+<!-- M4TOOLS:PRODUCTS:START -->
+
 | Release | Description | Link |
 | :--- | :--- | :--- |
 | **Minecraft Server Network — Custom Work** | Professional Minecraft network development, custom plugins, server configuration, proxy integration, and performance optimization | [m4tools.org](https://m4tools.org/products/minecraft-server-cw) |
@@ -30,6 +31,8 @@
 | **Crimson Eye — ASCII Python Code** | Terminal ASCII animation script | [m4tools.org](https://m4tools.org/products/crimson-eye-ascii) |
 | **Christmas Cat — ASCII** | Terminal ASCII art / animation script | [m4tools.org](https://m4tools.org/products/christmas-cat-ascii) |
 | **Blood Moon — ASCII** | Terminal ASCII art / animation script | [m4tools.org](https://m4tools.org/products/blood-moon-ascii) |
+
+<!-- M4TOOLS:PRODUCTS:END -->
 
 ---
 
