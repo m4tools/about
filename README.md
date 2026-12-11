@@ -22,8 +22,8 @@
 
 | Release | Description | Link |
 | :--- | :--- | :--- |
-| **Custom Work - Counter Strike 1.6 Server Setup** | Professional Counter-Strike 1.6 server development, installation, configuration, and customization. From AMX Mod X integration and custom plugins to gameplay... | [m4tools.org](https://m4tools.org/products/cs16-cw-setup) |
 | **Custom Work - Minecraft Server Network** | Professional Minecraft server network development, customization, configuration, and integration. Get a tailored multiplayer experience with custom systems,... | [m4tools.org](https://m4tools.org/products/minecraft-server-cw) |
+| **Custom Work - Counter Strike 1.6 Server Setup** | Professional Counter-Strike 1.6 server development, installation, configuration, and customization. From AMX Mod X integration and custom plugins to gameplay... | [m4tools.org](https://m4tools.org/products/cs16-cw-setup) |
 | **Extra Item: M4 Dark Knight** | Adds a powerful M4 Dark Knight weapon with special mode, zoom, and custom effects to CS 1.6. | [m4tools.org](https://m4tools.org/products/extra-item-m4-dark-knight) |
 | **Crimson Eye - ASCII Python Code** | Crimson Eye - ASCII Python Code | [m4tools.org](https://m4tools.org/products/crimson-eye-ascii) |
 | **Merry Christmas Cat - ASCII Python Code** | A cozy 1280×720 60 FPS pixel-art Christmas animation in Python featuring a playful tabby cat, twinkling tree lights, falling snow, and built-in music-box aud... | [m4tools.org](https://m4tools.org/products/christmas-cat-ascii) |
