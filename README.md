@@ -22,7 +22,8 @@
 
 | Release | Description | Link |
 | :--- | :--- | :--- |
-| **Custom Work - Minecraft Client** | Custom Work - Minecraft Client | [m4tools.org](https://m4tools.org/products/custom-work-minecraft-client) |
+| **Custom Minecraft Client Development** | Build a Minecraft client tailored to your playstyle—performance, UI, modules—without cheats or EULA violations. | [m4tools.org](https://m4tools.org/products/custom-minecraft-client) |
+| **Custom Work - Minecraft Server Network** | Professional Minecraft server network development, customization, configuration, and integration. Get a tailored multiplayer experience with custom systems,... | [m4tools.org](https://m4tools.org/products/minecraft-server-cw) |
 | **Crimson Eye - ASCII Python Code** | Crimson Eye - ASCII Python Code | [m4tools.org](https://m4tools.org/products/crimson-eye-ascii) |
 | **Merry Christmas Cat - ASCII Python Code** | A cozy 1280×720 60 FPS pixel-art Christmas animation in Python featuring a playful tabby cat, twinkling tree lights, falling snow, and built-in music-box aud... | [m4tools.org](https://m4tools.org/products/christmas-cat-ascii) |
 | **AMXX Map Manager** | Complete Zombie Escape / CS 1.6 map voting, RTV, admin vote menus, voice countdown queue, and safe round-end map transition manager for AMX Mod X (v1.0). | [m4tools.org](https://m4tools.org/products/amxx-mapmanager) |
@@ -31,7 +32,6 @@
 | **Blood Moon Tree - ASCII Python Code** | ASCII Blood Moon Tree Coded With Python | [m4tools.org](https://m4tools.org/products/blood-moon-ascii) |
 | **God of war 1 - Arabic Edition** | God Of War I - Arabic Edition by Khalil Ahmed | [m4tools.org](https://m4tools.org/products/god-of-war-1-arabic-edition) |
 | **[ZE] Astra** | Astra Is a CSO Weapon Published by Counter-Strike Nexon or what known with (CSO) | [m4tools.org](https://m4tools.org/products/ze-astra1) |
-| **Custom Work - Minecraft Server Network** | Professional Minecraft server network development, customization, configuration, and integration. Get a tailored multiplayer experience with custom systems,... | [m4tools.org](https://m4tools.org/products/minecraft-server-cw) |
 | **Custom Work - Counter Strike 1.6 Server Setup** | Professional Counter-Strike 1.6 server development, installation, configuration, and customization. From AMX Mod X integration and custom plugins to gameplay... | [m4tools.org](https://m4tools.org/products/cs16-cw-setup) |
 | **Extra Item: M4 Dark Knight** | Adds a powerful M4 Dark Knight weapon with special mode, zoom, and custom effects to CS 1.6. | [m4tools.org](https://m4tools.org/products/extra-item-m4-dark-knight) |
 
