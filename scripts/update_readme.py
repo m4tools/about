@@ -56,7 +56,7 @@ def fetch_products() -> dict:
     except json.JSONDecodeError as exc:
         if "/aes.js" in raw:
             raise RuntimeError(
-                "InfinityFree's /aes.js bot challenge blocked direct HTTP fetch from GitHub Actions. "
+                "/aes.js bot challenge blocked direct HTTP fetch from GitHub Actions. "
                 "Save a product in m4tools.org admin (which pushes products directly via repository_dispatch) "
                 "or place Cloudflare in front of m4tools.org for manual/scheduled runs."
             ) from exc
