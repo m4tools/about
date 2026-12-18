@@ -22,6 +22,7 @@
 
 | Release | Description | Link |
 | :--- | :--- | :--- |
+| **Stun Rifle (Standalone) – Counter‑Strike 1.6 AMXX Plugin** | Unleash a powerful stun rifle that immobilizes zombies, deals area damage, and slows enemies – all without any external mods. | [m4tools.org](https://m4tools.org/products/stun-rifle-standalone) |
 | **Merry Christmas Cat - ASCII Python Code** | A cozy 1280×720 60 FPS pixel-art Christmas animation in Python featuring a playful tabby cat, twinkling tree lights, falling snow, and built-in music-box aud... | [m4tools.org](https://m4tools.org/products/christmas-cat-ascii) |
 | **ASCII Christmas Tree - 3D Animated Holiday Spectacle** | Bring the holiday spirit to your screen with a mesmerizing 3‑D ASCII Christmas tree that grows, lights up, and plays a festive soundtrack – all in a single P... | [m4tools.org](https://m4tools.org/products/ascii-christmas-tree-3d-animated-holiday-spectacle) |
 | **Extra Item: M4 Dark Knight** | Adds a powerful M4 Dark Knight weapon with special mode, zoom, and custom effects to CS 1.6. | [m4tools.org](https://m4tools.org/products/extra-item-m4-dark-knight) |
@@ -33,7 +34,6 @@
 | **Custom CS 1.6 Client & UI Overhaul** | Get a fully branded, polished CS 1.6 client with custom HUD, menus, sound packs, and server‑linked features—no cheats, just quality of life. | [m4tools.org](https://m4tools.org/products/custom-cs-1-6-client-ui-overhaul) |
 | **Custom Minecraft Client Development** | Build a Minecraft client tailored to your playstyle—performance, UI, modules—without cheats or EULA violations. | [m4tools.org](https://m4tools.org/products/custom-minecraft-client) |
 | **Custom Work - Minecraft Server Network** | Professional Minecraft server network development, customization, configuration, and integration. Get a tailored multiplayer experience with custom systems,... | [m4tools.org](https://m4tools.org/products/minecraft-server-cw) |
-| **AMXX Map Manager** | Complete Zombie Escape / CS 1.6 map voting, RTV, admin vote menus, voice countdown queue, and safe round-end map transition manager for AMX Mod X (v1.0). | [m4tools.org](https://m4tools.org/products/amxx-mapmanager) |
 
 <!-- M4TOOLS:PRODUCTS:END -->
 
