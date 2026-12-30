@@ -22,18 +22,18 @@
 
 | Release | Description | Link |
 | :--- | :--- | :--- |
+| **ASCII Dark Fantasy Knight – Animated Portrait Renderer** | Turn any high‑contrast dark‑fantasy knight illustration into a cinematic 720×864 ASCII MP4 with flowing cape physics, blade glint, and embers—all from a pure... | [m4tools.org](https://m4tools.org/products/ascii-dark-fantasy-knight-renderer) |
+| **Hanabi Fireworks – Python Text-Glyph Animation** | Bring a dazzling 12‑second Japanese fireworks display to your desktop with a single Python script—no sound, just glowing text‑glyph art that you can export a... | [m4tools.org](https://m4tools.org/products/hanabi-fireworks-python-animation) |
+| **ASCII Christmas Tree - 3D Animated Holiday Spectacle** | Bring the holiday spirit to your screen with a mesmerizing 3‑D ASCII Christmas tree that grows, lights up, and plays a festive soundtrack – all in a single P... | [m4tools.org](https://m4tools.org/products/ascii-christmas-tree-3d-animated-holiday-spectacle) |
 | **Everyday Skills: 60 Skills for Claude** | Unlock 60 ready‑made Claude skills in one ZIP—write, code, plan, and manage your life faster than ever. | [m4tools.org](https://m4tools.org/products/everyday-skills-for-claude) |
 | **Black Hole - ASCII Code** | Black Hole - ASCII Code Developed With Python | [m4tools.org](https://m4tools.org/products/black-hole-ascii-code) |
 | **VTracer - SVG Converter** | VTracer is an AI-enhanced desktop application and open-source engine that converts raster images (PNG, JPEG, WebP) into scalable vector graphics (SVG) entire... | [m4tools.org](https://m4tools.org/products/vtracer-svg-converter) |
 | **Crimson Eye - ASCII Python Code** | Crimson Eye - ASCII Python Code | [m4tools.org](https://m4tools.org/products/crimson-eye-ascii) |
-| **ASCII Christmas Tree - 3D Animated Holiday Spectacle** | Bring the holiday spirit to your screen with a mesmerizing 3‑D ASCII Christmas tree that grows, lights up, and plays a festive soundtrack – all in a single P... | [m4tools.org](https://m4tools.org/products/ascii-christmas-tree-3d-animated-holiday-spectacle) |
 | **Zombie Escape Rebuild v1.3p1** | Rebuild the classic CS zombie escape with modern features, dynamic modes, and full customization—free, open‑source, and ready for ReHLDS. | [m4tools.org](https://m4tools.org/products/zombie-escape-rebuild-v1-3p1) |
 | **Blood Moon Tree - ASCII Python Code** | ASCII Blood Moon Tree Coded With Python | [m4tools.org](https://m4tools.org/products/blood-moon-ascii) |
 | **PES 2017 Crowd Remover (No Crowd CPK + DpFileList Generator v1.5)** | Instantly clear every stadium in PES 2017, drop crowd rendering, and boost FPS with a 91 KB mod—no coding, just drop & play. | [m4tools.org](https://m4tools.org/products/pes-2017-crowd-remover-no-crowd) |
 | **Merry Christmas Cat - ASCII Python Code** | A cozy 1280×720 60 FPS pixel-art Christmas animation in Python featuring a playful tabby cat, twinkling tree lights, falling snow, and built-in music-box aud... | [m4tools.org](https://m4tools.org/products/christmas-cat-ascii) |
 | **GWarheads 2.3 – Realistic Explosives Pack** | Unleash battlefield chaos with 200+ realistic warheads, from thermobaric to nuclear, all with accurate blast radii and damage dropoff. | [m4tools.org](https://m4tools.org/products/gwarheads-2-3-realistic-explosives-pack) |
-| **Aurora Sky - ASCII Code \| Python** | [h1][gradient start="#5900ff" end="#ae00ff" mid="51"]Aurora Sky - [gradient start="#ccce40" end="#0062ff" mid="51"]Python Code [/h1] - Requires Python 3.0+ -... | [m4tools.org](https://m4tools.org/products/aurora-sky-ascii-code-python) |
-| **Extra Item: M4 Dark Knight** | Adds a powerful M4 Dark Knight weapon with special mode, zoom, and custom effects to CS 1.6. | [m4tools.org](https://m4tools.org/products/extra-item-m4-dark-knight) |
 
 <!-- M4TOOLS:PRODUCTS:END -->
 
